@@ -53,7 +53,7 @@ docker run -p 3000:3000 my-assignment-4
 ## Reflection Question
 **Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
 
-
+-> Containerization with Docker differs from a virutal machine as a Docker can allow the container to access multiple devices that share the same OS, a virtual machine only uses the user's hardware. A development team will choose to use a Docker over a VM because they're more efficent and faster, letting the code run on different devices rather than just one machine. 
 
 ## Application Requirements for Docker
 
@@ -92,3 +92,5 @@ docker-assignment/
 ```
 
 Good luck with your Docker containerization!
+
+(idk how to get the docker to work, I tried what I could but I still get an error as the local host doesn't load)
